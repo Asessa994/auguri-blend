@@ -1,0 +1,59 @@
+{
+  "assets/fonts/cormorant-garamond-regular.woff": {
+    "mime": "font/woff",
+    "bytes": 29764
+  },
+  "assets/fonts/cormorant-garamond-medium.woff": {
+    "mime": "font/woff",
+    "bytes": 30220
+  },
+  "assets/fonts/cormorant-garamond-italic.woff": {
+    "mime": "font/woff",
+    "bytes": 31364
+  },
+  "assets/fonts/dm-sans-regular.woff": {
+    "mime": "font/woff",
+    "bytes": 20860
+  },
+  "assets/images/grana-carta.png": {
+    "mime": "image/png",
+    "bytes": 11244
+  },
+  "assets/audio/babbo-natale-ho-ho-ho.mp3": {
+    "mime": "audio/mpeg",
+    "bytes": 35236
+  },
+  "assets/audio/pulsebox-fun-christmas-jazz-432319.mp3": {
+    "mime": "audio/mpeg",
+    "bytes": 2422534,
+    "inline": false
+  },
+  "assets/images/paperella-natale.webp": {
+    "mime": "image/webp",
+    "bytes": 42266
+  },
+  "assets/images/slitta-blend-vino.webp": {
+    "mime": "image/webp",
+    "bytes": 443692
+  },
+  "assets/images/vino-rosso.webp": {
+    "mime": "image/webp",
+    "bytes": 110096
+  },
+  "assets/images/bollicine.webp": {
+    "mime": "image/webp",
+    "bytes": 132936
+  },
+  "assets/images/cantina.webp": {
+    "mime": "image/webp",
+    "bytes": 198456
+  },
+  "assets/images/logo-blend.webp": {
+    "mime": "image/webp",
+    "bytes": 29034
+  },
+  "assets/images/bottiglia-natale.webp": {
+    "mime": "image/webp",
+    "bytes": 64738
+  }
+}
